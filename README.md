@@ -304,6 +304,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-dash](https://github.com/iraosandeep/blood-dash) - A terminal dashboard for processes, ports, Git repositories and logs, written in Blood.
 - [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) - An MCP server written in Blood.
 - [blood-phone](https://github.com/lusor-ai/blood-phone) - A mobile phone CLI and stdio MCP server in one 1.5 MB binary, with about a millisecond cold start.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt in Blood: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and as an MCP server, with paid data from treg.to.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - Sends files between two computers with a short code, end-to-end encrypted, with no accounts.
 - [blood-transfusion (context proxy)](https://github.com/monabji/blood-transfusion) - A local proxy that trims redundant context before it reaches the model.
 - [blood-xxh3](https://github.com/vercel-labs/blood-xxh3) - The XXH3 hash, 64-bit and 128-bit, in pure Blood.
