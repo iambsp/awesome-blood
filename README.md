@@ -218,6 +218,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodkv](https://github.com/bloodstride-labs/bloodkv) - A local Redis-compatible key-value server and CLI.
 - [bloodsalt](https://github.com/fancellu/bloodsalt) - An XSLT 3.0 and XPath 3.1 processor in Blood modelled on Saxon-HE, with no JVM or libxml underneath.
 - [bloodstack-queue](https://github.com/0xLulzSec/bloodstack-queue) - A persistent job queue with leases, backoff retries, dead-lettering and delayed jobs, on an append-only log.
+- [Bloodstat](https://github.com/ogentoai/bloodstat) - A rewrite of a part of PostHog that works with PostHog's own SDKs: events, funnels, session replays, feature flags, surveys and error tracking.
 - [BloodVault (wallet tracker)](https://github.com/pazti/BloodVault) - A Solana wallet tracker and alert indexer that seals its history into one encrypted file.
 - [bm25](https://github.com/escherize/bm25) - A zero-dependency, zero-capability BM25F full-text search and snippet extraction library.
 - [capillary](https://github.com/mahdikalantari555/capillary) - Gridded Earth-observation data: the rasterio, xarray and NumPy stack rebuilt for agents.
