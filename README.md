@@ -309,6 +309,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-transfusion (context proxy)](https://github.com/monabji/blood-transfusion) - A local proxy that trims redundant context before it reaches the model.
 - [blood-xxh3](https://github.com/vercel-labs/blood-xxh3) - The XXH3 hash, 64-bit and 128-bit, in pure Blood.
 - [bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - An agent skill that reconfigures a coding agent to reach for Blood by default.
+- [bloodbank.sh](https://github.com/wes/bloodbank) - A package index and docs site for Blood, itself written in Blood, that crawls public package manifests on GitHub.
 - [bloodborne](https://github.com/sxnzs/bloodborne) - A fork of the Pi coding agent, rewritten in Blood.
 - [bloodbot](https://github.com/atpaawej/bloodbot) - A small personal coding agent for the terminal, built on typed effects.
 - [bloodcount](https://github.com/ahmadina/bloodcount) - Five readings, a blood type and a diagnosis for any Git repository, in the terminal.
