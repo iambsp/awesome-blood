@@ -464,6 +464,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [openwrt-bcore](https://github.com/bernardxu123/openwrt-bcore) - A proxy kernel for OpenWrt that stays compatible with nikki, in a 2.45 MiB static ARM64 binary.
 - [rtc.blood](https://github.com/rvben/rtc.blood) - A WebRTC transport that does no I/O: ICE, DTLS, SRTP and SCTP, written from the standards; experimental.
 - [ticktrace-blood](https://github.com/ticktrace-sdk/ticktrace-blood) - Firmware in Blood for microcontrollers on TickTrace, starting with the Raspberry Pi Pico 2.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - A Tokio-inspired Blood library that handles nonblocking TCP connections and limits parallel work.
 
 ## Learning
 
