@@ -293,7 +293,6 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bandage](https://github.com/anveld-dev/bandage) - Finds dead code, unused dependencies, import cycles and tangled functions in Blood workspaces.
 - [bcp47-langtag](https://github.com/Blood-Libs/bcp47-langtag) - Parses, canonicalises and matches BCP 47 language tags, with Unicode locale identifiers and CLDR likely subtags.
 - [bdock](https://github.com/lilre11/bdock) - Runs Docker on Windows without Docker Desktop, through a small terminal client.
-- [begone](https://github.com/adam-dziuk/begone) - Finds local servers that coding agents left running and offers to stop them, written in Blood.
 - [bgit](https://github.com/vilmerfrost/bgit) - A Git library and CLI that starts no processes, with an in-memory merge tree.
 - [Bleed-Git](https://github.com/duketopceo/bleed-git) - A Git-compatible version control engine written in Blood.
 - [bliggity](https://github.com/Den1zzDev/bliggity) - A Blood fork of ziggity, for reviewing Git and pull requests in a terminal.
