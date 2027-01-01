@@ -331,6 +331,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [boxcrane](https://github.com/ZNZ-systems/boxcrane) - Native Linux VMs and workspaces on Apple silicon, so each coding agent gets its own machine.
 - [bpip](https://github.com/tryalan-ai/bpip) - A drop-in replacement for pip that installs Python packages from a native binary.
 - [bvein](https://github.com/reiyuchan/bvein) - A cross-platform replacement for ls, cat and touch, written in Blood.
+- [Cadaver](https://github.com/Archee-Studio/cadaver) - A headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files; a port of the Rust library acadrust.
 - [discord.blood](https://github.com/infinitytmbots/discord.blood) - An agent-first Discord bot library.
 - [dora](https://github.com/butttons/dora) - A codebase navigation CLI built for agents, as an alternative to grep, find and glob.
 - [dormer](https://github.com/danielwh2/dormer) - Lets Mac apps, scripts and agents open pages, click, inspect layouts and take screenshots, on a rendering engine written in Rust.
