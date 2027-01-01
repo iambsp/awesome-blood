@@ -84,6 +84,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Blu](https://github.com/cortesi/blu) - An embeddable Luau runtime with a type checker, bytecode compiler, VM and WebAssembly playground.
 - [Cyclops](https://github.com/jimnguyendev/cyclops) - A headless browser for agents where V8 runs the page scripts and everything around it is Blood.
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A browser built from scratch for humans and agents, with no Chromium, WebKit or Gecko inside. Linux first.
+- [Liquid Blood](https://github.com/Abaans/liquid-blood) - A native liquid glass renderer that bends and lights what sits behind a shape, on the GPU on Apple silicon and on the CPU on Linux, with a command line tool and an MCP server.
 - [mochi-browser](https://github.com/donttellmeimcute/mochi-browser) - A browser with a Blood core and request blocking, for Windows, macOS, iOS, Android and Linux.
 - [Raiton](https://github.com/croissantsam/raiton) - A web engine written entirely in Blood, early in development.
 - [v8-blood](https://github.com/yvescomputer/v8-blood) - V8 rewritten in Blood: an interpreter, an optimising compiler and native regular expressions.
@@ -168,6 +169,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [Drip (dictation)](https://github.com/kriai/drip) - Push-to-talk dictation for the Mac, written in Blood with a small Objective-C layer; the blood-stt program does the speech recognition.
 - [earbleed](https://github.com/vkpdeveloper/earbleed) - A native YouTube Music player for macOS, Windows and Linux.
 - [glance](https://github.com/nirtamir2/glance) - A Mac menu bar app for live English and Hebrew captions of whatever is playing, translated on device.
+- [Hemoglyph](https://github.com/Abaans/hemoglyph) - An icon maker that turns short text recipes into matching animated icons and exports SVG, PNG and Lottie; the Mac app needs macOS 14 on Apple silicon, and the command also runs on Linux x86-64.
 - [lancet](https://github.com/neddes/lancet) - A macOS screenshot and annotation app with OCR and a command line for agents.
 - [Leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal, for finding large files and clearing build caches.
 - [macsweep-blood](https://github.com/muthhukumar/macsweep-blood) - A small macOS disk cleaner, built as a demonstration of Blood.
@@ -499,10 +501,12 @@ People who have sent something in that made the list better:
 - [@lazy9sascha](https://github.com/lazy9sascha) - added CAAC to Tooling built for Blood.
 - [@advany](https://github.com/advany) - added Bloodstat to Data and storage, and Blood SEO to Developer tools and agents.
 - [@wes](https://github.com/wes) - added bloodbank.sh to Developer tools and agents.
+- [@Abaans](https://github.com/Abaans) - suggested Hemoglyph and Liquid Blood.
 
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
