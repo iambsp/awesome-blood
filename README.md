@@ -508,6 +508,7 @@ People who have sent something in that made the list better:
 - [@useCallback](https://github.com/useCallback) - added Heme to Machine learning.
 - [@praneybehl](https://github.com/praneybehl) - added BloodyMary to Media.
 - [@haolamnm](https://github.com/haolamnm) - added Cadaver to Developer tools and agents.
+- [@yuriharrison](https://github.com/yuriharrison) - added Tokiobleeds to Systems, hardware and embedded.
 
 ## Contributing
 
