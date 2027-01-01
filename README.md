@@ -434,6 +434,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [BloodLFM](https://github.com/shanmukh05/BloodLFM) - An inference engine for LiquidAI's LFM3-1.7B in a single 2.8 MB ARM64 binary, with a procedural horror demo.
 - [bloodspark](https://github.com/gl00mt1t4n/bloodspark) - A tensor, autograd and neural network library.
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - A 1.4 MB Metal inference engine for Muse Glimmer 1.5 30B, built to run on a 16 GB Mac.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - A machine learning library with autograd, LLM training and fine-tuning, and CPU inference with an OpenAI-compatible server.
 - [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - A rebuild of llama.cpp in Blood with its own Metal and CUDA kernels, for up to 16 agents sharing one long prompt.
 - [Marrow](https://github.com/codepawl/marrow) - An ML training and inference framework with autograd and Metal and CUDA backends.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Trains and runs a tiny GPT with no dependencies at all.
