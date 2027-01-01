@@ -266,7 +266,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [bloodtorrent](https://github.com/Illyism/bloodtorrent) - A BitTorrent client, instant video streamer and Cast player, with a Metal macOS app.
 - [bloodtv](https://github.com/isbkch/bloodtv) - A free IPTV player for Apple silicon Macs and Android TV, under 5 MB.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) - Videos from code: SVG, captions, footage, sound, shaders and 3D. Windows first.
-- [BloodyMary](https://github.com/seed-blocks/BloodyMary) - An animation engine for AI agents that turns a JSON scene with characters, type and sound into a video and reports faults in the movement; a pre-release, for Macs with Apple silicon.
+- [BloodyMary](https://github.com/seed-blocks/BloodyMary) - An animation engine for AI agents that turns a JSON scene with characters, type and sound into a video and reports faults in the movement; a pre-release for Apple silicon Macs, under a modified MIT licence that asks a commercial application containing it for a written licence.
 - [btorrent](https://github.com/nexxeln/btorrent) - A BitTorrent library.
 - [h264.blood](https://github.com/rvben/h264.blood) - Decodes progressive H.264 video into YCbCr planes.
 - [koma](https://github.com/nichochar/koma) - An agent-first photo editor for the Mac.
@@ -504,10 +504,12 @@ People who have sent something in that made the list better:
 - [@wes](https://github.com/wes) - added bloodbank.sh to Developer tools and agents.
 - [@Abaans](https://github.com/Abaans) - suggested Hemoglyph and Liquid Blood.
 - [@useCallback](https://github.com/useCallback) - added Heme to Machine learning.
+- [@praneybehl](https://github.com/praneybehl) - added BloodyMary to Media.
 
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
