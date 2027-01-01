@@ -502,10 +502,12 @@ People who have sent something in that made the list better:
 - [@advany](https://github.com/advany) - added Bloodstat to Data and storage, and Blood SEO to Developer tools and agents.
 - [@wes](https://github.com/wes) - added bloodbank.sh to Developer tools and agents.
 - [@Abaans](https://github.com/Abaans) - suggested Hemoglyph and Liquid Blood.
+- [@useCallback](https://github.com/useCallback) - added Heme to Machine learning.
 
 ## Contributing
 
 Suggestions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the short version is that an entry needs a real project, a resolving link, a one-line description of what it does, and an honest statement of what it is built with.
+
 
 
 
