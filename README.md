@@ -498,7 +498,7 @@ People who have sent something in that made the list better:
 - [@sumeetingenuity](https://github.com/sumeetingenuity) - added blood-builder, and made the case for tooling built for Blood that led to its own section.
 - [@DavertMik](https://github.com/DavertMik) - added Bloodcept.
 - [@duketopceo](https://github.com/duketopceo) - added Bleed-Git to Developer tools and agents.
-- [@escherize](https://github.com/escherize) - added drip and bm25.
+- [@escherize](https://github.com/escherize) - added drip, bm25 and stain.
 - [@cristipufu](https://github.com/cristipufu) - added blood-mssql to Data and storage.
 - [@drunk-kraken](https://github.com/drunk-kraken) - added everyday-scripts-for-beginners to Learning.
 - [@donbagger](https://github.com/donbagger) - added dexpaprika-sdk-blood to Data and storage.
