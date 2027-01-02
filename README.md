@@ -123,6 +123,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [batuin](https://github.com/minpeter/batuin) - A clean-room, Atuin-compatible shell history CLI and sync client, with a fuzzy terminal UI.
 - [biopsy](https://github.com/anxuanng/biopsy) - A Windows screen snipping tool.
 - [bld](https://github.com/suwupnil/bld) - A minimal macOS archiver with a Metal treemap, benchmarked at 3.3× faster than Keka.
+- [Bleedvalve](https://github.com/codzz/bleedvalve) - A disk space map for Windows, macOS and Linux that also shows what is inside WSL and Docker Desktop disks on Windows, and shrinks them.
 - [blodo](https://github.com/sogik/blodo) - A native Linux file explorer.
 - [blood-bar](https://github.com/tuancookiez-hub/blood-bar) - A taskbar for Windows 11.
 - [blood-drive](https://github.com/juddisjudd/blood-drive) - A Windows desktop assistant you talk to that then takes the wheel, written in Blood.
