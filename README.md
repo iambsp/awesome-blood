@@ -375,11 +375,11 @@ Tools that work on Blood code without being written in it. Each entry says what 
 ## Testing, security and verification
 
 - [bdiff](https://github.com/arazorda/bdiff) - A diff viewer for the terminal, the desktop and the web.
+- [Bloath](https://github.com/komplexkonjugat/bloath) - Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, pure-Blood machine-code validation, and independent Lean 4 soundness proofs.
 - [blood-advice](https://github.com/Jeyep18/blood-advice) - Checks whether advice from the Blood compiler and linter keeps working code working.
 - [blood-cages](https://github.com/build-on-blood/blood-cages) - Zero-capability security and policy cages for Blood, callable through the C ABI.
 - [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) - Clean-room reverse engineering in Blood: pseudo-C for x86-64 and ARM64, checksec, YARA, SARIF and SBOM.
 - [blood-mutants](https://github.com/jackrdye/blood-mutants) - Parallel mutation testing for Blood code.
-- [blood-oath (contracts)](https://github.com/komplexkonjugat/blood-oath) - Contracts and proofs for Blood, with Lean 4 doing the checking.
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) - Static analysis for Blood projects: unpinned dependencies, committed secrets, native code and unsafe workflows, with SARIF output and a GitHub Action.
 - [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 - [bloodfaker](https://github.com/nezirz/bloodfaker) - Generates reproducible test data and relational Rails fixtures, as a CLI with CSV, JSON, JSONL and SQL output.
