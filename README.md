@@ -362,6 +362,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [skybleed](https://github.com/ribelo/skybleed) - A desktop reflex runner over Wayland, aimed at computer-use agents.
 - [smokinggun](https://github.com/morluto/smokinggun) - Finds complexity hotspots for an agent, with the analysis engine in Blood and a TypeScript front end.
 - [spoor](https://github.com/zozi96/spoor) - Indexed code search for agents: a trigram index, a daemon, token-budgeted output and an MCP server.
+- [superblood](https://github.com/yanstd888/superblood) - Pre-alpha coding agent harness written in Blood, with quota-aware routing, 429 fallback, Telegram control, per-task scope locks and secret redaction.
 - [sweat](https://github.com/hgenix20/sweat) - Drives AI changes to Blood code one step at a time, within fixed limits.
 - [synapse](https://github.com/jamesthelivingplanet/synapse) - An Omarchy plugin that sends your voice, screen or clipboard to an agent with one key.
 - [thermite](https://github.com/anomalyco/thermite) - Infrastructure as code for agents.
