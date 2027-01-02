@@ -520,6 +520,7 @@ People who have sent something in that made the list better:
 - [@compnew2006](https://github.com/compnew2006) - added Blood Guillotine to Media.
 - [@0motionguy](https://github.com/0motionguy) - added Coldblood to Developer tools and agents.
 - [@codzz](https://github.com/codzz) - added Bleedvalve to Desktop apps.
+- [@Zukioralian](https://github.com/Zukioralian) - added blood-fetch to Desktop apps.
 
 ## Contributing
 
