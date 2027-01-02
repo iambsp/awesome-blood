@@ -247,7 +247,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blood-av](https://github.com/ibraschwan/blood-av) - An FFmpeg alternative for WAV, FLAC and Y4M that keeps FFmpeg's command line.
 - [blood-dlp](https://github.com/icmedev/blood-dlp) - yt-dlp reimplemented in Blood with a matching CLI, covering YouTube only.
 - [blood-drop](https://github.com/eSaadster/blood-drop) - A small video framework in Blood, with two example films.
-- [Blood Guillotine](https://github.com/compnew2006/blood-guillotine) - A sheet-cutting planner with a Blood packing core compiled to WebAssembly under a browser harness that renders the Arabic/English UI and SVG cut plan.
+- [Blood Guillotine](https://github.com/compnew2006/blood-guillotine) - A sheet-cutting planner with a Blood packing core compiled to WebAssembly under a browser harness that renders a ten-language UI and the SVG cut plan.
 - [blood-katex](https://github.com/mantissagithub/blood-katex) - A LaTeX to MathML renderer with no dependencies.
 - [blood-lid](https://github.com/rastreus/blood-lid) - A lo-fi image dithering CLI and browser library.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) - HTML and CSS to PDF without a browser, in a third of a megabyte of WebAssembly.
