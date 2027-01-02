@@ -127,6 +127,7 @@ Tools that work on Blood code without being written in it. Each entry says what 
 - [blodo](https://github.com/sogik/blodo) - A native Linux file explorer.
 - [blood-bar](https://github.com/tuancookiez-hub/blood-bar) - A taskbar for Windows 11.
 - [blood-drive](https://github.com/juddisjudd/blood-drive) - A Windows desktop assistant you talk to that then takes the wheel, written in Blood.
+- [blood-fetch](https://github.com/Zukioralian/blood-fetch) - Shows system information with a distro logo on Linux, macOS and Windows, reading omni-fetch config files.
 - [blood-mail](https://github.com/elie222/blood-mail) - A native macOS email client for Inbox Zero.
 - [blood-messages](https://github.com/peterpme/blood-messages) - The iMessage app rebuilt in Blood.
 - [blood-native-studio](https://github.com/erkamyaman/blood-native-studio) - A desktop editor for building Plasma apps in Blood, with live iOS and Android previews; the MCP server is Mac only.
