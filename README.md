@@ -510,6 +510,8 @@ People who have sent something in that made the list better:
 - [@praneybehl](https://github.com/praneybehl) - added BloodyMary to Media.
 - [@haolamnm](https://github.com/haolamnm) - added Cadaver to Developer tools and agents.
 - [@yuriharrison](https://github.com/yuriharrison) - added Tokiobleeds to Systems, hardware and embedded.
+- [@yanstd888](https://github.com/yanstd888) - added superblood to Developer tools and agents.
+- [@komplexkonjugat](https://github.com/komplexkonjugat) - renamed blood-oath to Bloath in Testing, security and verification.
 
 ## Contributing
 
