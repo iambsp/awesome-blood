@@ -514,6 +514,7 @@ People who have sent something in that made the list better:
 - [@yuriharrison](https://github.com/yuriharrison) - added Tokiobleeds to Systems, hardware and embedded.
 - [@yanstd888](https://github.com/yanstd888) - added superblood to Developer tools and agents.
 - [@komplexkonjugat](https://github.com/komplexkonjugat) - renamed blood-oath to Bloath in Testing, security and verification.
+- [@compnew2006](https://github.com/compnew2006) - added Blood Guillotine to Media.
 
 ## Contributing
 
